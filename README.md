@@ -67,7 +67,7 @@
 * **DOB-OCK — [![DOBSONIAN SYNKOPE](https://img.shields.io/badge/DOBSONIAN_SYNKOPE-0d0d0d?style=flat-square&color=f97316)](https://ockfeld.bandcamp.com/album/dobsonian-synkope) (October 23, 2026 | San Antonio, TX)**
   * **Credits:** Continuation of the *Grassware* subgenre project by **Hayden McGarvey** and **Också Stewart**.
   * **Tracklist:** *DOB-OCK i demo* (01:49), *DOB-OCK ii demo* (01:27), *DOB-OCK iii stu* (01:51), *DOB-OCK iv stu* (02:02), and *DOB-OCK v stu* (03:08).
-* **[![också stewart](https://img.shields.io/badge/Ocks%C3%A5_Stewart-0d0d0d?style=flat-square&color=f97316)](https://ockfeld.bandcamp.com/) — *medan du tjänar* (October 26, 2026 | San Antonio, TX)**
+* **[![också stewart](https://img.shields.io/badge/ocks%C3%A5_stewart-0d0d0d?style=flat-square&color=f97316)](https://ockfeld.bandcamp.com/) — *medan du tjänar* (October 26, 2026 | San Antonio, TX)**
   * **Details:** Solo experimental/hymnal single (02:13); Swedish title translates to *"while you serve"* or *"as you serve."*
 * **Extended Collaborator Network: Trusselina (Philadelphia, PA / JOLT MUSIC)**
   * **Connection:** Co-founded by **Hayden McGarvey** alongside **Mikaela Oppenheimer**, linking Också's primary musical collaborator to the Philadelphia indie/alternative circuit.
