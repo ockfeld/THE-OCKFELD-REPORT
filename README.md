@@ -70,7 +70,7 @@
 * **Extended Collaborator Network: Trusselina (Philadelphia, PA / JOLT MUSIC)**
   * **Connection:** Co-founded by **Hayden McGarvey** alongside **Mikaela Oppenheimer**, linking Också's primary musical collaborator to the Philadelphia indie/alternative circuit.
   * **Releases:** *(Live) Texas/Mama Doves Flying* (September 2025), *Gastro / Trusselina Archimboldi* (July 2026), and the 8-track LP *The Point's a Truss, My Trusselina* (October 9, 2026, released two weeks prior to *DOBSONIAN SYNKOPE*).
-* **Offline, Catalog & Notation Archive:** Maintains an 8-year-old, 304 GB bit-perfect lossless local audio database—indexed in a multi-part PDF catalog with alphabetical navigation at [![ockfeld.github.io/itunes/](https://img.shields.io/badge/ockfeld.github.io%2Fitunes%2F-0d0d0d?style=flat-square&color=f97316)](https://ockfeld.github.io/itunes/)—alongside seven legacy MuseScore accounts reflecting formal music theory and notation practice.
+* **Offline, Catalog & Notation Archive:** Maintains an 8-year-old, 304 GB bit-perfect lossless local audio database—indexed in a multi-part PDF catalog with alphabetical navigation at [![itunes](https://img.shields.io/badge/itunes-0d0d0d?style=flat-square&color=f97316)](https://ockfeld.github.io/itunes/)—alongside seven legacy MuseScore accounts reflecting formal music theory and notation practice.
 
 ---
 
