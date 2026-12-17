@@ -9,17 +9,17 @@
   <style>
     :root {
       --bg-color: #ffffff;
-      --surface-color: #f6f8fa;
-      --surface-alt: #f9fafb;
+      --surface-color: #f4f9f7;
+      --surface-alt: #f9fbfa;
       --text-color: #1f2328;
       --text-strong: #000000;
       --text-em: #424a53;
       --border-color: #d0d7de;
-      --code-border: #d0d7de;
-      --accent-orange: #ea580c;
-      --accent-orange-hover: #c2410c;
-      --accent-amber: #b45309;
-      --code-text: #c2410c;
+      --code-border: #b7d4ca;
+      --accent-green: #2e856e;
+      --accent-green-hover: #1e6b56;
+      --accent-green-deep: #1e6b56;
+      --code-text: #1e6b56;
     }
 
     @media (prefers-color-scheme: dark) {
@@ -31,11 +31,11 @@
         --text-strong: #ffffff;
         --text-em: #d0d7de;
         --border-color: #262626;
-        --code-border: #2a2a2a;
-        --accent-orange: #f97316;
-        --accent-orange-hover: #fdba74;
-        --accent-amber: #f59e0b;
-        --code-text: #fdba74;
+        --code-border: #2a3b35;
+        --accent-green: #38a184;
+        --accent-green-hover: #68c4aa;
+        --accent-green-deep: #4db899;
+        --code-text: #68c4aa;
       }
     }
 
@@ -48,7 +48,7 @@
       padding: 0;
       background-color: var(--bg-color);
       color: var(--text-color);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
       line-height: 1.65;
       font-size: 16px;
     }
@@ -61,13 +61,13 @@
 
     /* Links */
     a {
-      color: var(--accent-orange);
+      color: var(--accent-green);
       text-decoration: none;
     }
 
     a:hover {
       text-decoration: underline;
-      color: var(--accent-orange-hover);
+      color: var(--accent-green-hover);
     }
 
     a em,
@@ -76,13 +76,13 @@
     }
 
     a code {
-      color: var(--accent-orange);
+      color: var(--accent-green);
       border-color: var(--code-border);
     }
 
     a:hover code {
-      color: var(--accent-orange-hover);
-      border-color: var(--accent-orange);
+      color: var(--accent-green-hover);
+      border-color: var(--accent-green);
     }
 
     /* Header Table */
@@ -99,7 +99,7 @@
     }
 
     .header-table td.title-cell {
-      border-left: 5px solid var(--accent-orange);
+      border-left: 5px solid var(--accent-green);
       padding-left: 1.15rem;
     }
 
@@ -111,7 +111,7 @@
       margin: 0;
       font-size: 1.5rem;
       letter-spacing: 0.04em;
-      color: var(--accent-amber);
+      color: var(--accent-green-deep);
     }
 
     /* Headings & Dividers */
@@ -121,10 +121,10 @@
       padding: 0.55rem 0.95rem;
       background-color: var(--surface-color);
       border: 1px solid var(--border-color);
-      border-left: 5px solid var(--accent-orange);
+      border-left: 5px solid var(--accent-green);
       font-size: 1.25rem;
       letter-spacing: 0.02em;
-      color: var(--accent-amber);
+      color: var(--accent-green-deep);
     }
 
     hr {
@@ -181,7 +181,7 @@
 
     .directory-table th {
       background-color: var(--surface-color);
-      color: var(--accent-amber);
+      color: var(--accent-green-deep);
       font-weight: 600;
     }
 
@@ -249,7 +249,7 @@
 
     <div class="badge-group report-badge">
       <a href="https://ockfeld.github.io/THE-OCKFELD-REPORT/" target="_blank" rel="noopener noreferrer">
-        <img alt="Live Web Report" src="https://img.shields.io/badge/LIVE_WEB_REPORT-ockfeld.github.io%2FTHE--OCKFELD--REPORT-0d0d0d?style=flat-square&labelColor=161616&color=f97316" />
+        <img alt="Live Web Report" src="https://img.shields.io/badge/LIVE_WEB_REPORT-ockfeld.github.io%2FTHE--OCKFELD--REPORT-0d0d0d?style=flat-square&labelColor=161616&color=2e856e" />
       </a>
     </div>
 
@@ -321,7 +321,7 @@
           <td>
             <div class="badge-group">
               <a href="http://pic-mania.yolasite.com/" target="_blank" rel="noopener noreferrer">
-                <img alt="Yolasite" src="https://img.shields.io/badge/pic--mania.yolasite.com-0d0d0d?style=flat-square&labelColor=161616&color=f59e0b" />
+                <img alt="Yolasite" src="https://img.shields.io/badge/pic--mania.yolasite.com-0d0d0d?style=flat-square&labelColor=161616&color=2e856e" />
               </a>
             </div>
           </td>
@@ -336,10 +336,10 @@
           <td>
             <div class="badge-group">
               <a href="https://www.deviantart.com/element6782" target="_blank" rel="noopener noreferrer">
-                <img alt="DeviantArt @element6782" src="https://img.shields.io/badge/@element6782-0d0d0d?style=flat-square&logo=deviantart&logoColor=f59e0b" />
+                <img alt="DeviantArt @element6782" src="https://img.shields.io/badge/@element6782-0d0d0d?style=flat-square&logo=deviantart&logoColor=2e856e" />
               </a>
               <a href="https://www.deviantart.com/kaedetsushima" target="_blank" rel="noopener noreferrer">
-                <img alt="DeviantArt @KaedeTsushima" src="https://img.shields.io/badge/@KaedeTsushima-0d0d0d?style=flat-square&logo=deviantart&logoColor=f97316" />
+                <img alt="DeviantArt @KaedeTsushima" src="https://img.shields.io/badge/@KaedeTsushima-0d0d0d?style=flat-square&logo=deviantart&logoColor=1e6b56" />
               </a>
             </div>
           </td>
@@ -353,7 +353,7 @@
           <td>
             <div class="badge-group">
               <a href="https://spacehey.com/ockfeld" target="_blank" rel="noopener noreferrer">
-                <img alt="SpaceHey" src="https://img.shields.io/badge/ockfeld-0d0d0d?style=flat-square&label=SpaceHey&labelColor=161616&color=f59e0b" />
+                <img alt="SpaceHey" src="https://img.shields.io/badge/ockfeld-0d0d0d?style=flat-square&label=SpaceHey&labelColor=161616&color=2e856e" />
               </a>
             </div>
           </td>
@@ -367,7 +367,7 @@
           <td>
             <div class="badge-group">
               <a href="https://www.flickr.com/photos/185082625@N02/" target="_blank" rel="noopener noreferrer">
-                <img alt="Flickr" src="https://img.shields.io/badge/185082625@N02-0d0d0d?style=flat-square&logo=flickr&logoColor=f59e0b" />
+                <img alt="Flickr" src="https://img.shields.io/badge/185082625@N02-0d0d0d?style=flat-square&logo=flickr&logoColor=2e856e" />
               </a>
             </div>
           </td>
@@ -382,7 +382,7 @@
           <td>
             <div class="badge-group">
               <a href="https://github.com/ockfeld" target="_blank" rel="noopener noreferrer">
-                <img alt="GitHub" src="https://img.shields.io/badge/ockfeld-0d0d0d?style=flat-square&logo=github&logoColor=f97316" />
+                <img alt="GitHub" src="https://img.shields.io/badge/ockfeld-0d0d0d?style=flat-square&logo=github&logoColor=1e6b56" />
               </a>
             </div>
           </td>
@@ -402,7 +402,7 @@
           <td>
             <div class="badge-group">
               <a href="https://www.instagram.com/ockfeld/" target="_blank" rel="noopener noreferrer">
-                <img alt="Instagram" src="https://img.shields.io/badge/@ockfeld-0d0d0d?style=flat-square&logo=instagram&logoColor=f59e0b" />
+                <img alt="Instagram" src="https://img.shields.io/badge/@ockfeld-0d0d0d?style=flat-square&logo=instagram&logoColor=2e856e" />
               </a>
             </div>
           </td>
@@ -416,7 +416,7 @@
           <td>
             <div class="badge-group">
               <a href="https://steamcommunity.com/id/ockfeld" target="_blank" rel="noopener noreferrer">
-                <img alt="Steam" src="https://img.shields.io/badge/ockfeld-0d0d0d?style=flat-square&logo=steam&logoColor=f97316" />
+                <img alt="Steam" src="https://img.shields.io/badge/ockfeld-0d0d0d?style=flat-square&logo=steam&logoColor=1e6b56" />
               </a>
             </div>
           </td>
@@ -429,7 +429,7 @@
           <td>
             <div class="badge-group">
               <a href="https://www.youtube.com/channel/UCYBwt-NCJgA4VJw0cy9Mj-Q" target="_blank" rel="noopener noreferrer">
-                <img alt="YouTube" src="https://img.shields.io/badge/@meowmix6782-0d0d0d?style=flat-square&logo=youtube&logoColor=f59e0b" />
+                <img alt="YouTube" src="https://img.shields.io/badge/@meowmix6782-0d0d0d?style=flat-square&logo=youtube&logoColor=2e856e" />
               </a>
             </div>
           </td>
@@ -443,7 +443,7 @@
           <td>
             <div class="badge-group">
               <a href="https://www.flickr.com/photos/185082625@N02/55618207059/in/photolist-2sJMRft" target="_blank" rel="noopener noreferrer">
-                <img alt="MuseScore" src="https://img.shields.io/badge/7_User_IDs-0d0d0d?style=flat-square&logo=musescore&logoColor=f97316" />
+                <img alt="MuseScore" src="https://img.shields.io/badge/7_User_IDs-0d0d0d?style=flat-square&logo=musescore&logoColor=1e6b56" />
               </a>
             </div>
           </td>
@@ -464,10 +464,10 @@
           <td>
             <div class="badge-group">
               <a href="https://ockfeld.bandcamp.com/" target="_blank" rel="noopener noreferrer">
-                <img alt="Bandcamp ockfeld" src="https://img.shields.io/badge/ockfeld-0d0d0d?style=flat-square&logo=bandcamp&logoColor=f59e0b" />
+                <img alt="Bandcamp ockfeld" src="https://img.shields.io/badge/ockfeld-0d0d0d?style=flat-square&logo=bandcamp&logoColor=2e856e" />
               </a>
               <a href="https://grassware.bandcamp.com/" target="_blank" rel="noopener noreferrer">
-                <img alt="Bandcamp grassware" src="https://img.shields.io/badge/grassware-0d0d0d?style=flat-square&logo=bandcamp&logoColor=f97316" />
+                <img alt="Bandcamp grassware" src="https://img.shields.io/badge/grassware-0d0d0d?style=flat-square&logo=bandcamp&logoColor=1e6b56" />
               </a>
             </div>
           </td>
@@ -478,13 +478,13 @@
           <td>
             <div class="badge-group">
               <a href="https://ockfeld.blogspot.com/" target="_blank" rel="noopener noreferrer">
-                <img alt="Blogger ockfeld" src="https://img.shields.io/badge/ockfeld-0d0d0d?style=flat-square&logo=blogger&logoColor=f59e0b" />
+                <img alt="Blogger ockfeld" src="https://img.shields.io/badge/ockfeld-0d0d0d?style=flat-square&logo=blogger&logoColor=2e856e" />
               </a>
               <a href="https://oformogetkomplex.blogspot.com/" target="_blank" rel="noopener noreferrer">
-                <img alt="oförmöget komplex" src="https://img.shields.io/badge/oformogetkomplex-0d0d0d?style=flat-square&logo=blogger&logoColor=f97316" />
+                <img alt="oförmöget komplex" src="https://img.shields.io/badge/oformogetkomplex-0d0d0d?style=flat-square&logo=blogger&logoColor=1e6b56" />
               </a>
               <a href="https://omma-stjarna.blogspot.com/" target="_blank" rel="noopener noreferrer">
-                <img alt="ömma stjärna" src="https://img.shields.io/badge/omma--stjarna-0d0d0d?style=flat-square&logo=blogger&logoColor=f59e0b" />
+                <img alt="ömma stjärna" src="https://img.shields.io/badge/omma--stjarna-0d0d0d?style=flat-square&logo=blogger&logoColor=2e856e" />
               </a>
             </div>
           </td>
