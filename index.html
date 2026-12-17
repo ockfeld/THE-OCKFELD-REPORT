@@ -246,6 +246,26 @@
       height: 20px;
     }
 
+    .directory-table td:nth-child(2) .badge-group a {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.15rem 0.45rem;
+      font-family: var(--font-archive);
+      font-size: 10px;
+      font-weight: normal;
+      font-style: normal;
+      font-synthesis: none;
+      line-height: 1.2;
+      text-decoration: none;
+      color: var(--header-title);
+      background: var(--panel);
+    }
+
+    .directory-table td:nth-child(2) .badge-group a:hover {
+      background: var(--tab-inactive);
+      color: var(--text);
+    }
+
     .report-badge {
       margin-bottom: 1.25rem;
       padding: 0.4rem 0.6rem;
@@ -285,7 +305,7 @@
         font-size: 10px;
       }
     }
-  
+
     /* Markdown-matched button/badge styling */
     .report-badge,
     .badge-group a,
@@ -303,7 +323,6 @@
       background: var(--tab-inactive);
       color: var(--text);
     }
-
   </style>
 </head>
 <body>
@@ -397,27 +416,21 @@
           <td><strong>Yolasite (Legacy)</strong></td>
           <td>
             <div class="badge-group">
-              <a href="http://pic-mania.yolasite.com/" target="_blank" rel="noopener noreferrer">
-                <img alt="Yolasite" src="https://img.shields.io/badge/pic--mania.yolasite.com-0d0d0d?style=flat-square&labelColor=899387&color=adb5ab" />
-              </a>
+              <a href="http://pic-mania.yolasite.com/" target="_blank" rel="noopener noreferrer">pic-mania.yolasite.com</a>
             </div>
           </td>
           <td>
             Early 2009 site inviting users to email animal photos to
             <a href="mailto:element6782@live.com"><code>element6782@live.com</code></a>
-           <br>(<code>skapade detta 2009</code>).
+            <br>(<code>skapade detta 2009</code>).
           </td>
         </tr>
         <tr>
           <td><strong>DeviantArt</strong></td>
           <td>
             <div class="badge-group">
-              <a href="https://www.deviantart.com/element6782" target="_blank" rel="noopener noreferrer">
-                <img alt="DeviantArt @element6782" src="https://img.shields.io/badge/@element6782-899387?style=flat-square&logo=deviantart&logoColor=e3e8e1" />
-              </a>
-              <a href="https://www.deviantart.com/kaedetsushima" target="_blank" rel="noopener noreferrer">
-                <img alt="DeviantArt @KaedeTsushima" src="https://img.shields.io/badge/@KaedeTsushima-899387?style=flat-square&logo=deviantart&logoColor=e3e8e1" />
-              </a>
+              <a href="https://www.deviantart.com/element6782" target="_blank" rel="noopener noreferrer">@element6782</a>
+              <a href="https://www.deviantart.com/kaedetsushima" target="_blank" rel="noopener noreferrer">@KaedeTsushima</a>
             </div>
           </td>
           <td>
@@ -429,9 +442,7 @@
           <td><strong>SpaceHey</strong></td>
           <td>
             <div class="badge-group">
-              <a href="https://spacehey.com/ockfeld" target="_blank" rel="noopener noreferrer">
-                <img alt="SpaceHey" src="https://img.shields.io/badge/ockfeld-0d0d0d?style=flat-square&label=SpaceHey&labelColor=899387&color=adb5ab" />
-              </a>
+              <a href="https://spacehey.com/ockfeld" target="_blank" rel="noopener noreferrer">SpaceHey: ockfeld</a>
             </div>
           </td>
           <td>
@@ -443,9 +454,7 @@
           <td><strong>Flickr</strong></td>
           <td>
             <div class="badge-group">
-              <a href="https://www.flickr.com/photos/185082625@N02/" target="_blank" rel="noopener noreferrer">
-                <img alt="Flickr" src="https://img.shields.io/badge/185082625@N02-899387?style=flat-square&logo=flickr&logoColor=e3e8e1" />
-              </a>
+              <a href="https://www.flickr.com/photos/185082625@N02/" target="_blank" rel="noopener noreferrer">185082625@N02</a>
             </div>
           </td>
           <td>
@@ -458,14 +467,12 @@
           <td><strong>GitHub</strong></td>
           <td>
             <div class="badge-group">
-              <a href="https://github.com/ockfeld" target="_blank" rel="noopener noreferrer">
-                <img alt="GitHub" src="https://img.shields.io/badge/ockfeld-899387?style=flat-square&logo=github&logoColor=e3e8e1" />
-              </a>
+              <a href="https://github.com/ockfeld" target="_blank" rel="noopener noreferrer">ockfeld</a>
             </div>
           </td>
           <td>
             Hosts static GitHub Pages editions and web tools built across November–December 2026:
-			<a href="https://ockfeld.github.io/komplex/" target="_blank" rel="noopener noreferrer"><code>komplex</code></a>,
+            <a href="https://ockfeld.github.io/komplex/" target="_blank" rel="noopener noreferrer"><code>komplex</code></a>,
             <a href="https://github.com/ockfeld/flickr-shuffle" target="_blank" rel="noopener noreferrer"><code>flickr-shuffle</code></a>
             (<a href="https://ockfeld.github.io/flickr-shuffle/" target="_blank" rel="noopener noreferrer">live app</a>),
             <a href="https://ockfeld.github.io/komp.system/" target="_blank" rel="noopener noreferrer"><code>komp.system</code></a>,
@@ -478,9 +485,7 @@
           <td><strong>Instagram</strong></td>
           <td>
             <div class="badge-group">
-              <a href="https://www.instagram.com/ockfeld/" target="_blank" rel="noopener noreferrer">
-                <img alt="Instagram" src="https://img.shields.io/badge/@ockfeld-899387?style=flat-square&logo=instagram&logoColor=e3e8e1" />
-              </a>
+              <a href="https://www.instagram.com/ockfeld/" target="_blank" rel="noopener noreferrer">@ockfeld</a>
             </div>
           </td>
           <td>
@@ -492,9 +497,7 @@
           <td><strong>Steam</strong></td>
           <td>
             <div class="badge-group">
-              <a href="https://steamcommunity.com/id/ockfeld" target="_blank" rel="noopener noreferrer">
-                <img alt="Steam" src="https://img.shields.io/badge/ockfeld-899387?style=flat-square&logo=steam&logoColor=e3e8e1" />
-              </a>
+              <a href="https://steamcommunity.com/id/ockfeld" target="_blank" rel="noopener noreferrer">ockfeld</a>
             </div>
           </td>
           <td>
@@ -505,9 +508,7 @@
           <td><strong>YouTube</strong></td>
           <td>
             <div class="badge-group">
-              <a href="https://www.youtube.com/channel/UCYBwt-NCJgA4VJw0cy9Mj-Q" target="_blank" rel="noopener noreferrer">
-                <img alt="YouTube" src="https://img.shields.io/badge/@meowmix6782-899387?style=flat-square&logo=youtube&logoColor=e3e8e1" />
-              </a>
+              <a href="https://www.youtube.com/channel/UCYBwt-NCJgA4VJw0cy9Mj-Q" target="_blank" rel="noopener noreferrer">@meowmix6782</a>
             </div>
           </td>
           <td>
@@ -519,9 +520,7 @@
           <td><strong>MuseScore (Legacy)</strong></td>
           <td>
             <div class="badge-group">
-              <a href="https://www.flickr.com/photos/185082625@N02/55618207059/in/photolist-2sJMRft" target="_blank" rel="noopener noreferrer">
-                <img alt="MuseScore" src="https://img.shields.io/badge/7_User_IDs-899387?style=flat-square&logo=musescore&logoColor=e3e8e1" />
-              </a>
+              <a href="https://www.flickr.com/photos/185082625@N02/55618207059/in/photolist-2sJMRft" target="_blank" rel="noopener noreferrer">7 User IDs</a>
             </div>
           </td>
           <td>
@@ -540,12 +539,8 @@
           <td><strong>Bandcamp</strong></td>
           <td>
             <div class="badge-group">
-              <a href="https://ockfeld.bandcamp.com/" target="_blank" rel="noopener noreferrer">
-                <img alt="Bandcamp ockfeld" src="https://img.shields.io/badge/ockfeld-899387?style=flat-square&logo=bandcamp&logoColor=e3e8e1" />
-              </a>
-              <a href="https://grassware.bandcamp.com/" target="_blank" rel="noopener noreferrer">
-                <img alt="Bandcamp grassware" src="https://img.shields.io/badge/grassware-899387?style=flat-square&logo=bandcamp&logoColor=e3e8e1" />
-              </a>
+              <a href="https://ockfeld.bandcamp.com/" target="_blank" rel="noopener noreferrer">ockfeld</a>
+              <a href="https://grassware.bandcamp.com/" target="_blank" rel="noopener noreferrer">grassware</a>
             </div>
           </td>
           <td>Hosts solo and collaborative electronic/experimental releases from 2023 and 2026.</td>
@@ -554,15 +549,9 @@
           <td><strong>Blogger</strong></td>
           <td>
             <div class="badge-group">
-              <a href="https://ockfeld.blogspot.com/" target="_blank" rel="noopener noreferrer">
-                <img alt="Blogger ockfeld" src="https://img.shields.io/badge/ockfeld-899387?style=flat-square&logo=blogger&logoColor=e3e8e1" />
-              </a>
-              <a href="https://oformogetkomplex.blogspot.com/" target="_blank" rel="noopener noreferrer">
-                <img alt="oförmöget komplex" src="https://img.shields.io/badge/oformogetkomplex-899387?style=flat-square&logo=blogger&logoColor=e3e8e1" />
-              </a>
-              <a href="https://omma-stjarna.blogspot.com/" target="_blank" rel="noopener noreferrer">
-                <img alt="ömma stjärna" src="https://img.shields.io/badge/omma--stjarna-899387?style=flat-square&logo=blogger&logoColor=e3e8e1" />
-              </a>
+              <a href="https://ockfeld.blogspot.com/" target="_blank" rel="noopener noreferrer">ockfeld</a>
+              <a href="https://oformogetkomplex.blogspot.com/" target="_blank" rel="noopener noreferrer">oformogetkomplex</a>
+              <a href="https://omma-stjarna.blogspot.com/" target="_blank" rel="noopener noreferrer">omma-stjarna</a>
             </div>
           </td>
           <td>
