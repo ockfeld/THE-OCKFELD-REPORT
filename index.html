@@ -7,67 +7,83 @@
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
   <style>
-    :root {
-      --bg-color: #ffffff;
-      --surface-color: #f4f9f7;
-      --surface-alt: #f9fbfa;
-      --text-color: #1f2328;
-      --text-strong: #000000;
-      --text-em: #424a53;
-      --border-color: #d0d7de;
-      --code-border: #b7d4ca;
-      --accent-green: #2e856e;
-      --accent-green-hover: #1e6b56;
-      --accent-green-deep: #1e6b56;
-      --code-text: #1e6b56;
+    @font-face {
+      font-family: "OckfeldMSGothic";
+      src: url("MS-Gothic.woff2") format("woff2");
+      font-weight: normal;
+      font-style: normal;
+      font-display: block;
     }
 
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg-color: #0d0d0d;
-        --surface-color: #161616;
-        --surface-alt: #121212;
-        --text-color: #e6edf3;
-        --text-strong: #ffffff;
-        --text-em: #d0d7de;
-        --border-color: #262626;
-        --code-border: #2a3b35;
-        --accent-green: #38a184;
-        --accent-green-hover: #68c4aa;
-        --accent-green-deep: #4db899;
-        --code-text: #68c4aa;
-      }
+    @font-face {
+      font-family: "OckfeldMSGothic";
+      src: url("MS-Gothic.woff2") format("woff2");
+      font-weight: bold;
+      font-style: normal;
+      font-display: block;
+    }
+
+    :root {
+      --bg: #c3c9c1;           /* Main page & active tab sage-gray */
+      --panel: #899387;        /* Header & footer olive-slate bar */
+      --subpanel: #b9c0b7;     /* Secondary bar / card fill */
+      --tab-inactive: #adb5ab; /* Inactive button / tab surface */
+      --border: #3c433b;       /* Crisp dark charcoal-olive border */
+      --bevel: #dfe5dd;        /* Classic 1px top/left light highlight */
+      --text: #141714;         /* Primary dark ink text */
+      --muted: #3f463e;        /* Secondary / muted slate text */
+      --accent: #000000;       /* Bold black active accent */
+      --header-title: #e3e8e1; /* Light title text on dark olive header */
+      --font-archive: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
     }
 
     * {
       box-sizing: border-box;
+      border-radius: 0 !important;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    *::-webkit-scrollbar {
+      display: none;
+      width: 0;
+      height: 0;
     }
 
     html, body {
       margin: 0;
       padding: 0;
-      background-color: var(--bg-color);
-      color: var(--text-color);
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-archive);
+      font-weight: normal;
+      font-style: normal;
+      font-synthesis: none;
       line-height: 1.65;
-      font-size: 16px;
+      font-size: 15px;
+      min-height: 100dvh;
+      overflow-x: hidden;
     }
 
     main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 2.5rem 1.5rem 4rem;
+      max-width: 920px;
+      margin: 2rem auto;
+      padding: 1.75rem 1.5rem 2.5rem;
+      background: var(--subpanel);
+      border: 1px solid var(--border);
+      box-shadow: inset 1px 1px 0 var(--bevel), 0 8px 24px rgba(32, 37, 31, 0.25);
     }
 
     /* Links */
     a {
-      color: var(--accent-green);
-      text-decoration: none;
+      color: var(--text);
+      font-weight: bold;
+      text-decoration: underline;
     }
 
     a:hover {
-      text-decoration: underline;
-      color: var(--accent-green-hover);
+      color: var(--accent);
+      background: var(--tab-inactive);
     }
 
     a em,
@@ -76,60 +92,72 @@
     }
 
     a code {
-      color: var(--accent-green);
-      border-color: var(--code-border);
+      color: var(--text);
+      border-color: var(--border);
     }
 
     a:hover code {
-      color: var(--accent-green-hover);
-      border-color: var(--accent-green);
+      color: var(--accent);
+      background: var(--bg);
     }
 
     /* Header Table */
     .header-table {
       border-collapse: collapse;
-      margin-bottom: 1.75rem;
-      width: auto;
+      margin-bottom: 1.25rem;
+      width: 100%;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      box-shadow: inset 1px 1px 0 var(--bevel);
     }
 
     .header-table td {
-      border: 1px solid var(--border-color);
+      border: 1px solid var(--border);
       padding: 0.65rem 1rem;
       vertical-align: middle;
     }
 
+    .header-table td:first-child {
+      width: 1%;
+      background: var(--subpanel);
+    }
+
     .header-table td.title-cell {
-      border-left: 5px solid var(--accent-green);
+      background: var(--panel);
       padding-left: 1.15rem;
     }
 
     .header-table img {
       display: block;
+      border: 1px solid var(--border);
     }
 
     .header-table h2 {
       margin: 0;
       font-size: 1.5rem;
-      letter-spacing: 0.04em;
-      color: var(--accent-green-deep);
+      letter-spacing: 0.06em;
+      color: var(--header-title);
+      text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.3);
     }
 
     /* Headings & Dividers */
     h2.section-heading {
       margin-top: 2rem;
       margin-bottom: 1rem;
-      padding: 0.55rem 0.95rem;
-      background-color: var(--surface-color);
-      border: 1px solid var(--border-color);
-      border-left: 5px solid var(--accent-green);
-      font-size: 1.25rem;
-      letter-spacing: 0.02em;
-      color: var(--accent-green-deep);
+      padding: 0.55rem 0.9rem;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      box-shadow: inset 1px 1px 0 var(--bevel);
+      font-size: 1.15rem;
+      letter-spacing: 0.04em;
+      color: var(--header-title);
+      text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.25);
     }
 
     hr {
       border: 0;
-      border-top: 1px solid var(--border-color);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 1px 0 var(--bevel);
       margin: 2rem 0;
     }
 
@@ -154,13 +182,14 @@
 
     /* Inline Code */
     code {
-      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
-      font-size: 0.875em;
-      background-color: var(--surface-color);
-      color: var(--code-text);
-      padding: 0.15em 0.4em;
-      border-radius: 4px;
-      border: 1px solid var(--code-border);
+      font-family: var(--font-archive);
+      font-synthesis: none;
+      font-size: 0.9em;
+      background: var(--tab-inactive);
+      color: var(--text);
+      padding: 0.1em 0.4em;
+      border: 1px solid var(--border);
+      box-shadow: inset 1px 1px 0 var(--bevel);
     }
 
     /* Data Table */
@@ -168,25 +197,33 @@
       width: 100%;
       border-collapse: collapse;
       margin-bottom: 1.5rem;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
+      background: var(--bg);
+      box-shadow: inset 1px 1px 0 var(--bevel);
     }
 
     .directory-table th,
     .directory-table td {
-      border: 1px solid var(--border-color);
+      border: 1px solid var(--border);
       padding: 0.65rem 0.85rem;
       text-align: left;
       vertical-align: middle;
     }
 
     .directory-table th {
-      background-color: var(--surface-color);
-      color: var(--accent-green-deep);
-      font-weight: 600;
+      background: var(--panel);
+      color: var(--header-title);
+      font-weight: bold;
+      letter-spacing: 0.03em;
+      box-shadow: inset 1px 1px 0 var(--bevel);
+    }
+
+    .directory-table tr:nth-child(odd) td {
+      background: var(--bg);
     }
 
     .directory-table tr:nth-child(even) td {
-      background-color: var(--surface-alt);
+      background: var(--tab-inactive);
     }
 
     .badge-group {
@@ -199,6 +236,8 @@
     .badge-group a {
       display: inline-flex;
       line-height: 0;
+      border: 1px solid var(--border);
+      box-shadow: inset 1px 1px 0 var(--bevel);
     }
 
     .badge-group img {
@@ -207,24 +246,42 @@
     }
 
     .report-badge {
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.25rem;
+      padding: 0.4rem 0.6rem;
+      background: var(--tab-inactive);
+      border: 1px solid var(--border);
+      box-shadow: inset 1px 1px 0 var(--bevel);
     }
 
     strong {
-      color: var(--text-strong);
+      color: var(--accent);
+      font-weight: bold;
     }
 
     em {
-      color: var(--text-em);
+      color: var(--muted);
+      font-style: italic;
     }
 
-    @media (max-width: 640px) {
+    @media (max-width: 760px) {
       main {
-        padding: 1.5rem 1rem 3rem;
+        margin: 0.75rem;
+        padding: 1rem 0.85rem 2rem;
+        font-size: 13px;
       }
+
+      .header-table h2 {
+        font-size: 1.15rem;
+      }
+
+      h2.section-heading {
+        font-size: 1rem;
+      }
+
       .directory-table {
         display: block;
         overflow-x: auto;
+        font-size: 11.5px;
       }
     }
   </style>
