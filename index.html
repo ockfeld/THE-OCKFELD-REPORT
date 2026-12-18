@@ -257,20 +257,14 @@
       font-style: normal;
       line-height: 1.2;
       text-decoration: none;
-      color: var(--header-title);
+      color: #000000;
       background: var(--panel);
     }
 
     .directory-table tbody tr:nth-child(odd) td:nth-child(2) .badge-group a:nth-child(odd),
-    .directory-table tbody tr:nth-child(even) td:nth-child(2) .badge-group a:nth-child(even) {
-      color: #ffffff;
-    }
-
+    .directory-table tbody tr:nth-child(even) td:nth-child(2) .badge-group a:nth-child(even),
     .directory-table tbody tr:nth-child(odd) td:nth-child(2) .badge-group a:nth-child(even),
-    .directory-table tbody tr:nth-child(even) td:nth-child(2) .badge-group a:nth-child(odd) {
-      color: var(--header-title);
-    }
-
+    .directory-table tbody tr:nth-child(even) td:nth-child(2) .badge-group a:nth-child(odd),
     .inline-btn-group a,
     .inline-btn-group a:nth-child(odd),
     .inline-btn-group a:nth-child(even) {
@@ -328,6 +322,11 @@
       color: var(--header-title);
       border: 1px solid var(--border);
       box-shadow: inset 1px 1px 0 var(--bevel);
+    }
+
+    .directory-table td:nth-child(2) .badge-group a,
+    .inline-btn-group a {
+      color: #000000;
     }
 
     .badge-group a:hover,
