@@ -271,10 +271,20 @@
       color: #000000;
     }
 
-    .directory-table td:nth-child(2) .badge-group a:hover,
-    .inline-btn-group a:hover {
+    .inline-btn-group a,
+    .inline-btn-group a:nth-child(odd),
+    .inline-btn-group a:nth-child(even) {
+      background: var(--tab-inactive);
+    }
+
+    .directory-table td:nth-child(2) .badge-group a:hover {
       background: var(--tab-inactive);
       color: var(--text);
+    }
+
+    .inline-btn-group a:hover {
+      background: var(--panel);
+      color: var(--header-title);
     }
 
     .report-badge {
@@ -329,11 +339,20 @@
       color: #000000;
     }
 
+    .inline-btn-group a {
+      background: var(--tab-inactive);
+    }
+
     .badge-group a:hover,
     button:hover,
     .btn:hover {
       background: var(--tab-inactive);
       color: var(--text);
+    }
+
+    .inline-btn-group a:hover {
+      background: var(--panel);
+      color: var(--header-title);
     }
   </style>
 </head>
