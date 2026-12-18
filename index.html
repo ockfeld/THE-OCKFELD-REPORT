@@ -259,11 +259,13 @@
       background: var(--panel);
     }
 
-    .directory-table tbody tr:nth-child(odd) td:nth-child(2) .badge-group a {
+    .directory-table tbody tr:nth-child(odd) td:nth-child(2) .badge-group a:nth-child(odd),
+    .directory-table tbody tr:nth-child(even) td:nth-child(2) .badge-group a:nth-child(even) {
       color: #ffffff;
     }
 
-    .directory-table tbody tr:nth-child(even) td:nth-child(2) .badge-group a {
+    .directory-table tbody tr:nth-child(odd) td:nth-child(2) .badge-group a:nth-child(even),
+    .directory-table tbody tr:nth-child(even) td:nth-child(2) .badge-group a:nth-child(odd) {
       color: var(--header-title);
     }
 
