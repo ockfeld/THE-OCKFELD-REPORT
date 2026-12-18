@@ -32,6 +32,7 @@
       --bevel: #dfe5dd;        /* Classic 1px top/left light highlight */
       --text: #141714;         /* Primary dark ink text */
       --muted: #3f463e;        /* Secondary / muted slate text */
+      --title-track-bold: #5a6159; /* Slightly softer grey for bold title tracks */
       --accent: #000000;       /* Bold black active accent */
       --header-title: #e3e8e1; /* Light title text on dark olive header */
       --font-archive: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
@@ -281,6 +282,12 @@
     em {
       color: var(--muted);
       font-style: italic;
+    }
+
+    /* Bold title tracks */
+    strong em,
+    em strong {
+      color: var(--title-track-bold);
     }
 
     @media (max-width: 760px) {
