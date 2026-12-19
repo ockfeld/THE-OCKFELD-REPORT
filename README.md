@@ -21,6 +21,7 @@ THE-OCKFELD-REPORT/
 ├── assets/             # Static media and site assets
 ├── index.html          # Single-file static HTML/CSS report
 ├── MS-Gothic.woff2     # Self-hosted MS Gothic webfont fallback
+├── tiger.jpg           # Header tiger image
 ├── favicon.ico         # Site favicon
 └── README.md           # Repository documentation
 ```
