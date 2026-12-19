@@ -14,7 +14,7 @@ A self-hosted static web report documenting the 17-year digital footprint (2009�
 - **Chronological Timeline (2009–2026)** — Key milestones from early web pages through the 2026 essays, albums, and GitHub Pages portals.
 - **Core Thematic Synthesis** — Notes on anti-curation, data sovereignty, somatic engineering through music, and archival self-preservation.
 
-## File Structure
+## Project Structure
 
 ```text
 THE-OCKFELD-REPORT/
