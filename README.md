@@ -4,7 +4,6 @@ A self-hosted static web report documenting the 17-year digital footprint (2009â
 
 **Live Site:** [ockfeld.github.io/THE-OCKFELD-REPORT](https://ockfeld.github.io/THE-OCKFELD-REPORT/)
 
----
 
 ## Project Structure
 
