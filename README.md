@@ -6,6 +6,7 @@ A self-hosted static web report documenting the 17-year digital footprint (2009â
 
 ---
 
+
 ## Project Structure
 
 ```text
