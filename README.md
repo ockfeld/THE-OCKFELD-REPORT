@@ -6,14 +6,6 @@ A self-hosted static web report documenting the 17-year digital footprint (2009�
 
 ---
 
-## Overview
-
-- **Core Identity & Alias Matrix** — Handles across active and legacy platforms (`ockfeld`, `element6782`, `meowmix6782`, `GIRfan6782`, `KaedeTsushima`).
-- **Cross-Platform Account Directory** — Links and stats for Yolasite, DeviantArt, SpaceHey, Flickr, GitHub, Instagram, Steam, YouTube, MuseScore, Bandcamp, and Blogger.
-- **Discography, Collaborators & Music Network** — Releases from Grassware (*Ground State*), DOB-OCK (*DOBSONIAN SYNKOPE*), Trusselina, and the 304 GB offline audio archive catalog.
-- **Chronological Timeline (2009–2026)** — Key milestones from early web pages through the 2026 essays, albums, and GitHub Pages portals.
-- **Core Thematic Synthesis** — Notes on anti-curation, data sovereignty, somatic engineering through music, and archival self-preservation.
-
 ## Project Structure
 
 ```text
@@ -26,11 +18,14 @@ THE-OCKFELD-REPORT/
 └── README.md           # Repository documentation
 ```
 
-## Built With
+## Overview
 
-- Single-file static HTML/CSS (`index.html`)
-- Custom **MS Gothic** (`OckfeldMSGothic`) webfont styling
-- Hosted on GitHub Pages
+- **Core Identity & Alias Matrix** — Handles across active and legacy platforms (`ockfeld`, `element6782`, `meowmix6782`, `GIRfan6782`, `KaedeTsushima`).
+- **Cross-Platform Account Directory** — Links and stats for Yolasite, DeviantArt, SpaceHey, Flickr, GitHub, Instagram, Steam, YouTube, MuseScore, Bandcamp, and Blogger.
+- **Discography, Collaborators & Music Network** — Releases from Grassware (*Ground State*), DOB-OCK (*DOBSONIAN SYNKOPE*), Trusselina, and the 304 GB offline audio archive catalog.
+- **Chronological Timeline (2009–2026)** — Key milestones from early web pages through the 2026 essays, albums, and GitHub Pages portals.
+- **Core Thematic Synthesis** — Notes on anti-curation, data sovereignty, somatic engineering through music, and archival self-preservation.
+
 
 ## License
 
