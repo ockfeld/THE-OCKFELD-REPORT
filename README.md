@@ -6,7 +6,7 @@ A self-hosted static web report documenting the 17-year digital footprint (2009�
 
 ---
 
-## Contents
+## Overview
 
 - **Core Identity & Alias Matrix** — Handles across active and legacy platforms (`ockfeld`, `element6782`, `meowmix6782`, `GIRfan6782`, `KaedeTsushima`).
 - **Cross-Platform Account Directory** — Links and stats for Yolasite, DeviantArt, SpaceHey, Flickr, GitHub, Instagram, Steam, YouTube, MuseScore, Bandcamp, and Blogger.
@@ -21,6 +21,7 @@ THE-OCKFELD-REPORT/
 ├── assets/             # Static media and site assets
 ├── index.html          # Single-file static HTML/CSS report
 ├── MS-Gothic.woff2     # Self-hosted MS Gothic webfont fallback
+├── tiger.jpg           # Header tiger image
 ├── favicon.ico         # Site favicon
 └── README.md           # Repository documentation
 ```
