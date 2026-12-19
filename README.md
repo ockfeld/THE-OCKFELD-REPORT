@@ -1,0 +1,25 @@
+# THE OCKFELD REPORT
+
+A self-hosted static web report documenting the 17-year digital footprint (2009–2026) of **Också Stewart** (`ockfeld` / `element6782`)—a multi-instrumentalist, photographer, and bilingual writer based in San Antonio, Texas.
+
+**Live Site:** [ockfeld.github.io/THE-OCKFELD-REPORT](https://ockfeld.github.io/THE-OCKFELD-REPORT/)
+
+---
+
+## Contents
+
+- **Core Identity & Alias Matrix** — Handles across active and legacy platforms (`ockfeld`, `element6782`, `meowmix6782`, `GIRfan6782`, `KaedeTsushima`).
+- **Cross-Platform Account Directory** — Links and stats for Yolasite, DeviantArt, SpaceHey, Flickr, GitHub, Instagram, Steam, YouTube, MuseScore, Bandcamp, and Blogger.
+- **Discography, Collaborators & Music Network** — Releases from Grassware (*Ground State*), DOB-OCK (*DOBSONIAN SYNKOPE*), Trusselina, and the 304 GB offline audio archive catalog.
+- **Chronological Timeline (2009–2026)** — Key milestones from early web pages through the 2026 essays, albums, and GitHub Pages portals.
+- **Core Thematic Synthesis** — Notes on anti-curation, data sovereignty, somatic engineering through music, and archival self-preservation.
+
+## Built With
+
+- Single-file static HTML/CSS (`index.html`)
+- Custom **MS Gothic** (`OckfeldMSGothic`) webfont styling
+- Hosted on GitHub Pages
+
+## License
+
+© 2026 Också Stewart (`ockfeld`). All rights reserved.
